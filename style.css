@@ -243,3 +243,58 @@ body {
         font-size: 28px;
     }
 }
+
+
+
+
+
+
+
+
+
+
+.cute-btn {
+    display: block;
+    margin-top: 20px;
+    margin-left: 0;
+    padding: 10px 12px;
+text-indent: 1em;
+    border: 2px solid white;
+    border-radius: 10px;
+    margin: auto;
+    background: linear-gradient(135deg, #ff85b3, #ff4f91);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #ff4f9166;
+    transition: 0.3s ease;
+    animation: cutePulse 2s infinite;
+}
+.text-t{
+    text-decoration: none;
+}
+
+.cute-btn:hover {
+    transform: translateY(-5px) scale(1.06);
+    box-shadow: 0 10px 25px #ff4f91aa;
+    background: linear-gradient(135deg, #ff4f91, #ff85b3);
+}
+
+.cute-btn:active {
+    transform: scale(0.90);
+}
+
+@keyframes cutePulse {
+    0%, 100% {
+        box-shadow: 0 5px 15px #ff4f9166;
+    }
+    50% {
+        box-shadow: 0 5px 25px #ff4f91aa;
+    }
+}
+
+.btn-n{
+    width: 170px;
+}

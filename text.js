@@ -32,7 +32,8 @@ if(weatherCard.toLowerCase() === 'rainy'){
             all your worries. Enjoy the peaceful
             beauty of rainy days and fresh nature.
             </p>
-
+     <a class="text-t" href="./index.html"> <button class="cute-btn">Back💗</button></a>   
+        
         </div>
 
     </div>
@@ -73,8 +74,8 @@ else if(weatherCard.toLowerCase() === 'hot'){
             are getting warmer. Enjoy the
             golden sunshine and summer vibes.
             </p>
-
-        </div>
+     <a class="text-t" href="./index.html"> <button class="cute-btn">Back💗</button></a>   
+     </div>
 
     </div>
 
@@ -112,7 +113,7 @@ else if(weatherCard.toLowerCase() === 'cold'){
             beautiful winter mornings.
             Enjoy the magic of chilly weather.
             </p>
-
+\     <a class="text-t" href="./index.html"> <button class="cute-btn">Back💗</button></a>   
         </div>
 
     </div>
@@ -155,7 +156,7 @@ else if(weatherCard.toLowerCase() === 'cherry'){
             and peaceful spring days.
             Nature looks magical in blossom season.
             </p>
-
+\     <a class="text-t" href="./index.html"> <button class="cute-btn">Back💗</button></a>   
         </div>
 
     </div>
@@ -190,7 +191,9 @@ else{
         alt="Wrong Input">
 
     </div>
+    <br>
 
+     <a class="text-t" href="./index.html"> <button class="cute-btn">Back💗</button></a>   
     `)
 
 }
