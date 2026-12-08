@@ -1,0 +1,245 @@
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    padding: 30px 15px 40px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: 'Chakra Petch', sans-serif;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* MAIN HEADING */
+
+.heading {
+    font-family: 'Oswald', sans-serif;
+    color: white;
+    font-size: 48px;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    width: 100%;
+    animation: fadeInDown 1s;
+}
+
+.heading span {
+    color: #79d6e8;
+}
+
+/* WEATHER CARD */
+
+.card {
+    width: 350px !important;
+    max-width: 95%;
+    border: none !important;
+    border-radius: 22px !important;
+    overflow: hidden;
+    margin: 0 auto 30px;
+
+    flex-shrink: 0;
+
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+
+    animation: cardEntry 1s ease;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 55px rgba(0,0,0,0.5);
+}
+
+/* CARD IMAGE */
+
+.card-img-top {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.07);
+}
+
+/* CARD BODY */
+
+.card-body {
+    text-align: center;
+    padding: 25px !important;
+}
+
+.card-body h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #56616e;
+}
+
+.smiley1 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+/* RAINY */
+
+.card-r .card-body {
+    background: #dff5fa;
+}
+
+.card-r h1 {
+    color: #1686a5;
+}
+
+/* HOT */
+
+.card-h .card-body {
+    background: #fff0dc;
+}
+
+.card-h h1 {
+    color: #e58b28;
+}
+
+/* COLD */
+
+.card-c .card-body {
+    background: #e1edff;
+}
+
+.card-c h1 {
+    color: #3675c7;
+}
+
+/* CHERRY */
+
+.card-s .card-body {
+    background: #ffe6f0;
+}
+
+.card-s h1 {
+    color: #d75e91;
+}
+
+/* ERROR HEADING */
+
+.head1 {
+    color: #ffb3ca;
+    font-family: 'Oswald', sans-serif;
+    text-align: center;
+    font-size: 38px;
+    animation: fadeInDown 1s;
+}
+
+/* LINE */
+
+.line {
+    width: 100px;
+    height: 4px;
+    background: #79d6e8;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+/* IMAGE DISPLAY */
+
+.display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    width: 100%;
+}
+
+.imgeg {
+    width: 300px;
+    max-width: 90%;
+    border-radius: 20px;
+    animation: cardEntry 1s ease;
+}
+
+/* ANIMATIONS */
+
+@keyframes cardEntry {
+    from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 576px) {
+
+    body {
+        padding: 20px 10px 30px;
+    }
+
+    .heading {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .head1 {
+        font-size: 29px;
+    }
+
+    .card {
+        width: 320px !important;
+    }
+
+    .card-img-top {
+        height: 210px;
+    }
+
+    .card-body {
+        padding: 20px !important;
+    }
+
+    .card-body h1 {
+        font-size: 28px;
+    }
+}
