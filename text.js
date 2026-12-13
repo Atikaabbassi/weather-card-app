@@ -132,7 +132,7 @@ else if(weatherCard.toLowerCase() === 'cherry'){
         body{
             
           min-height: 100vh;
-    background-image: url(https://i.pinimg.com/originals/23/76/08/237608e0db73c1863e791b43cbf867f7.gif);
+    background-image: url(https://i.pinimg.com/originals/19/10/5a/19105a121908b28a2588e889f9096f86.gif);
     background-size: cover;
     background-repeat: no-repeat;
         }
